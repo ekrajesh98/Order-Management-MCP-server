@@ -1,0 +1,18 @@
+[project]
+name = "mcp_server"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Rajesh Muthusamy",email = "rajesh.muthusamy@mallow-tech.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13, <4.0"
+dependencies = [
+    "httpx (>=0.28.1,<0.29.0)",
+    "fastmcp (>=2.11.2,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
