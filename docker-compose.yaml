@@ -1,0 +1,15 @@
+services:
+  orders-mcp:
+    build:
+        context: .
+        dockerfile: docker/mcp/Dockerfile
+    image: orders_mcp
+    container_name: orders_mcp
+    ports:
+      - "127.0.0.1:8777:8000"
+    env_file:
+      - ./.env
+    environment:
+      - ORDERS_MCP_LOG_LEVEL=INFO
+    volumes:
+      - .:/app
